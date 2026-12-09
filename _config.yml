@@ -1,1 +1,7 @@
 include: [".well-known"]
+
+defaults:
+  - scope:
+      path: ".well-known"
+    values:
+      mime_type: "application/json"
